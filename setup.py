@@ -13,8 +13,8 @@ setup(
         "pyodbc>=5.0.1",
         "psycopg2-binary==2.9.9",
         "tqdm==4.66.3",
-        "pytest==9.0.3",
-        "python-dotenv==1.2.2",
+        "pytest==8.3.5",
+        "python-dotenv==1.0.1",
         "setuptools>=42.0.0",
     ],
     entry_points={
